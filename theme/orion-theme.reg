@@ -1,0 +1,24 @@
+Windows Registry Editor Version 5.00
+
+; Nelex Windows — tema "Orion" (escuro, destaque azul-violeta)
+; Aplicado ao usuário padrão na construção da ISO e ao usuário atual no pós-instalação.
+; Valores: 0 = escuro, 1 = claro.
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize]
+"AppsUseLightTheme"=dword:00000000
+"SystemUsesLightTheme"=dword:00000000
+"ColorPrevalence"=dword:00000001
+"EnableTransparency"=dword:00000001
+
+; Cor de destaque Orion: azul-violeta #5B5BD6 (BGR: D6 5B 5B)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\DWM]
+"AccentColor"=dword:00d65b5b
+"ColorizationColor"=dword:c4d65b5b
+"EnableAeroPeek"=dword:00000001
+
+; Barra de tarefas centralizada, sem Widgets, sem notícias
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"TaskbarAl"=dword:00000001
+"TaskbarDa"=dword:00000000
+"ShowTaskViewButton"=dword:00000000
+"Start_IrisRecommendations"=dword:00000000

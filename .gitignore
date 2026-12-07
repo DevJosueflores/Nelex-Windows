@@ -1,0 +1,10 @@
+# Nelex Windows — arquivos gerados / locais (não commitar)
+*.iso
+*.wim
+*.esd
+C:/NelexBuild/
+work/
+iso/
+mount/
+*.log
+assets/demo-video.mp4

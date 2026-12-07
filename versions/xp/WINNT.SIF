@@ -1,0 +1,39 @@
+; Nelex Windows — WINNT.SIF (modelo de instalacao automatica do Windows XP)
+; Copie este arquivo para a pasta do nLite / da ISO e EDITE a chave abaixo.
+; NUNCA commite a sua chave de verdade num repositorio publico.
+; O nLite gera este arquivo sozinho — este modelo e so uma referencia.
+
+[Data]
+    AutoPartition=0
+    MsDosInitiated="0"
+    UnattendedInstall="Yes"
+
+[Unattended]
+    UnattendMode=FullUnattended
+    OemSkipEula=Yes
+    OemPreinstall=No
+    TargetPath=\WINDOWS
+
+[GuiUnattended]
+    AdminPassword=""
+    EncryptedAdminPassword=NO
+    OEMSkipRegional=1
+    OemSkipWelcome=1
+    TimeZone=65
+
+[UserData]
+    ; TROQUE PELA SUA CHAVE DO WINDOWS XP (Home ou Pro, em maiusculas):
+    ProductKey=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
+    FullName="Josue"
+    OrgName="Nelex"
+    ComputerName=NELEX-PC
+
+[RegionalSettings]
+    LanguageGroup=10
+    Language=00000416
+
+[Identification]
+    JoinWorkgroup=WORKGROUP
+
+[Networking]
+    InstallDefaultComponents=Yes
