@@ -82,7 +82,20 @@ passo por versão: **[docs/versions-guide.md](docs/versions-guide.md)**.
 - Virtualização ativada na BIOS (para rodar apps Android)
 - ~20 GB livres em disco para construir a ISO
 
-## Como construir (resumo)
+## Instalador (.exe) — o jeito mais simples
+
+Prefere não digitar comando? Baixe o instalador **NelexWindows-Setup.exe**
+(aba **Actions** do repositório → workflow *"Build Nelex Windows
+installer (.exe)"* → artefato **NelexWindows-Setup**). É um instalador
+padrão do Windows (Inno Setup 6), em português, **sem anúncios e sem
+nenhum programa embutido**: Boas-vindas → Licença → Pasta de instalação
+→ Atalhos → Instalar → Concluir, com desinstalador próprio no Painel de
+Controle. Depois de instalado, abra o **Nelex Windows**, escolha a ISO
+oficial, o nível de limpeza e clique em **"Criar ISO do Nelex Windows"**
+— o programa faz todo o resto e mostra o progresso e o log na tela.
+Detalhes em [installer-app/README.md](installer-app/README.md).
+
+## Como construir (resumo, via PowerShell)
 
 ```powershell
 # 1. Baixe a ISO oficial e coloque em C:\NelexBuild\Win11_26H2.iso
